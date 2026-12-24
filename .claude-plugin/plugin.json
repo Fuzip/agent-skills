@@ -1,0 +1,10 @@
+{
+  "name": "agent-skills",
+  "description": "Operational procedures that guide AI agents through complex development tasks.",
+  "author": {
+    "name": "Fuzip",
+    "url": "https://github.com/Fuzip"
+  },
+  "repository": "https://github.com/Fuzip/agent-skills",
+  "license": "MIT"
+}

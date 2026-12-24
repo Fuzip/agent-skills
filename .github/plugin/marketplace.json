@@ -1,0 +1,16 @@
+{
+  "name": "fuzip",
+  "owner": {
+    "name": "Fuzip"
+  },
+  "metadata": {
+    "description": "Fuzip's agent skills"
+  },
+  "plugins": [
+    {
+      "name": "agent-skills",
+      "source": "./",
+      "description": "Operational procedures that guide AI agents through complex development tasks."
+    }
+  ]
+}
